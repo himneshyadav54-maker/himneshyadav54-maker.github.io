@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://himneshyadav54-maker.github.io/sitemap.xml
